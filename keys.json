@@ -1,0 +1,7 @@
+{
+  "client_id":"",
+  "client_secret":"",
+  "host":"https://devmyid.uz",
+  "web_host":"https://web.devmyid.uz",
+  "redirect_uri":"http://localhost:5500/"
+}

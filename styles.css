@@ -1,0 +1,107 @@
+body{font-family:Arial;padding:20px}
+.panel{display:flex;gap:10px;flex-wrap:wrap}
+input,select,button{padding:8px}
+pre{background:#eee;padding:10px;height:200px;overflow:auto}
+
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Inter, Arial, sans-serif;
+}
+
+body {
+    background: #f5f7fb;
+    padding: 30px;
+}
+
+h1 {
+    color: #981CBA;
+    margin-bottom: 20px;
+}
+
+.controls {
+    background: white;
+    padding: 24px;
+    border-radius: 20px;
+    box-shadow: 0 5px 30px rgba(0,0,0,.08);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+input,
+select {
+    padding: 12px 16px;
+    border: 1px solid #d9dce5;
+    border-radius: 12px;
+    font-size: 14px;
+    min-width: 220px;
+    transition: .2s;
+}
+
+input:focus,
+select:focus {
+    outline: none;
+    border-color: #981CBA;
+    box-shadow: 0 0 0 4px rgba(152,28,186,.15);
+}
+
+button {
+    background: #981CBA;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: .2s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(152,28,186,.3);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+#log {
+    margin-top: 20px;
+    background: #111827;
+    color: #00ff88;
+    border-radius: 20px;
+    padding: 20px;
+    height: 300px;
+    overflow-y: auto;
+    font-family: Consolas, monospace;
+    white-space: pre-wrap;
+}
+
+
+
+.status-card {
+    background: white;
+    border-radius: 20px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 5px 30px rgba(0,0,0,.08);
+}
+
+.status-item {
+    margin-bottom: 10px;
+}
+
+.status-label {
+    color: #6b7280;
+    font-size: 13px;
+}
+
+.status-value {
+    color: #111827;
+    font-size: 16px;
+    font-weight: 600;
+}

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>MyID WebSDK Demo</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<h1>MyID WebSDK Demo</h1>
+
+<div class="controls">
+
+    <select id="flow">
+        <option value="iframe">Iframe Flow</option>
+        <option value="redirect">Redirect Flow</option>
+    </select>
+
+    <select id="mode">
+        <option value="manual">
+            Ввод данных внутри MyID
+        </option>
+
+        <option value="passport">
+            Передать паспортные данные
+        </option>
+    </select>
+
+    <input
+        id="passport"
+        placeholder="AC1234567"
+    >
+
+    <input
+        id="birthDate"
+        type="date"
+    >
+
+    <button onclick="getToken()">
+        Get Token
+    </button>
+
+    <button onclick="createSession()">
+        Create Session
+    </button>
+
+    <button onclick="openMyID()">
+        Open MyID
+    </button>
+
+    <button onclick="getSessionResult()">
+        Get Result
+    </button>
+
+    <button onclick="getUserData()">
+        Get User Data
+    </button>
+
+</div>
+
+<div id="iframeContainer"></div>
+
+<pre id="log"></pre>
+
+<script src="app.js"></script>
+
+</body>
+</html>
